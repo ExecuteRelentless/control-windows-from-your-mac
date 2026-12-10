@@ -1,4 +1,4 @@
-# I run my Windows laptop from my Mac without touching it. Teams calls, webcam, email, files. Here's the exact setup.
+# I run my Windows laptop from my Mac without touching it. Teams calls, webcam, email and files.
 
 
 ![cover](images/cover.png)
